@@ -9,7 +9,7 @@
     <PackageVersion Include="Microsoft.Data.SqlClient" Version="8.0.0" />
     <PackageVersion Include="Microsoft.Extensions.Configuration.Abstractions" Version="10.0.2" />
     <PackageVersion Include="Microsoft.OpenApi" Version="3.11.1" />
-    <PackageVersion Include="Scalar.AspNetCore" Version="3.4.1" />
+    <PackageVersion Include="Scalar.AspNetCore" Version="3.4.3" />
     <PackageVersion Include="Scrutor" Version="7.0.0" />
     <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="11.0.0" />
     <PackageVersion Include="ZiggyCreatures.FusionCache" Version="2.10.0" />
